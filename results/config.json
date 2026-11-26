@@ -1,0 +1,54 @@
+{
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "n_train": 3000,
+  "n_test": 1500,
+  "test_seed_offset": 10000,
+  "n_features": 6,
+  "noise_sd": 1,
+  "true_propensity_bounds": [
+    0.1,
+    0.9
+  ],
+  "population_ate": 1,
+  "folds": 3,
+  "propensity_clip": 0.05,
+  "outcome_rf": {
+    "n_estimators": 150,
+    "min_samples_leaf": 5,
+    "n_jobs": 1
+  },
+  "final_rf": {
+    "n_estimators": 150,
+    "min_samples_leaf": 20,
+    "n_jobs": 1
+  },
+  "neural": {
+    "width": 64,
+    "epochs": 200,
+    "lr": 0.003,
+    "weight_decay": 0.001
+  },
+  "propensity_model": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+  "causal_forest": {
+    "n_estimators": 200,
+    "min_samples_leaf": 10,
+    "max_samples": 0.45,
+    "honest": true,
+    "inference": false,
+    "n_jobs": 1
+  },
+  "python": "3.12.16",
+  "packages": {
+    "dowhy": "0.14",
+    "econml": "0.17.1",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2"
+  }
+}

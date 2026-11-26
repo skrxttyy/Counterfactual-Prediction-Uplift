@@ -1,0 +1,1 @@
+digraph { T -> Y; x0 -> T; x1 -> T; x2 -> T; x0 -> Y; x1 -> Y; x2 -> Y; x3 -> Y; x4 -> Y; x5; }

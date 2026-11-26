@@ -1,0 +1,27 @@
+Adjustment set: x0, x1, x2
+
+Estimand type: EstimandType.NONPARAMETRIC_ATE
+
+### Estimand : 1
+Estimand name: backdoor
+Estimand expression:
+ d
+────(E[Y|x2,x0,x1])
+d[T]
+Estimand assumption 1, Unconfoundedness: If U→{T} and U→Y then P(Y|T,x2,x0,x1,U) = P(Y|T,x2,x0,x1)
+
+### Estimand : 2
+Estimand name: iv
+No such variable(s) found!
+
+### Estimand : 3
+Estimand name: frontdoor
+No such variable(s) found!
+
+### Estimand : 4
+Estimand name: general_adjustment
+Estimand expression:
+ d
+────(E[Y|x0,x1,x2])
+d[T]
+Estimand assumption 1, Unconfoundedness: If U→{T} and U→Y then P(Y|T,x0,x1,x2,U) = P(Y|T,x0,x1,x2)
